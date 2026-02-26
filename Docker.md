@@ -6,7 +6,7 @@ Docker in this project provides a reproducible development environment for both 
 ---
 
 ## Compose Services
-File: `/Users/reza/Documents/sag/docker-compose.yml`
+File: `/projectRoot/docker-compose.yml`
 
 There are 2 services:
 1. `backend`
@@ -49,13 +49,16 @@ Why:
 ## Commands
 Run full stack:
 ```bash
-docker compose up --build
+cd /projectRoot
+docker compose up
 ```
 
 Run only one service:
 ```bash
-docker compose up --build backend
-docker compose up --build frontend
+cd /projectRoot/backend
+docker compose up
+cd /projectRoot/frontend
+docker compose up
 ```
 
 Stop:
