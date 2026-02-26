@@ -6,7 +6,7 @@
 3. React Router
 4. Axios
 
-Main folder: `/Users/reza/Documents/sag/frontend`
+Main folder: `/projectRoot/frontend`
 
 ---
 
@@ -17,7 +17,7 @@ Key directories/files:
 3. `src/context/AuthContext` for auth state and user role context.
 4. `src/api/client` for Axios instance and API communication.
 5. `src/App.jsx` for route definitions.
-
+6. 'src/context/ThemeProvider' provides Theme(light/dark) for the entire app.
 ---
 
 ## Main UI Concepts
@@ -63,7 +63,7 @@ Protected routes:
 ## Build and Run
 Dev mode:
 ```bash
-cd /Users/reza/Documents/sag/frontend
+cd /projectRoot/frontend
 npm install
 npm run dev -- --host
 ```
@@ -75,8 +75,8 @@ npm run build
 
 With Docker:
 ```bash
-cd /Users/reza/Documents/sag
-docker compose up --build frontend
+cd /projectRoot
+docker compose up
 ```
 
 ---
