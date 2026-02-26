@@ -6,7 +6,7 @@
 3. JWT (Simple JWT)
 4. SQLite (current project setup)
 
-Main folder: `/Users/reza/Documents/sag/backend`
+Main folder: `/projectRoot/backend`
 
 ---
 
@@ -67,7 +67,7 @@ Covered:
 ## Run Locally
 Without Docker:
 ```bash
-cd /Users/reza/Documents/sag/backend
+cd /projectRoot/backend
 source .venv/bin/activate
 python manage.py migrate
 python manage.py seed_roles
@@ -76,6 +76,6 @@ python manage.py runserver
 
 With Docker:
 ```bash
-cd /Users/reza/Documents/sag
-docker compose up --build backend
+cd /projectRoot
+docker compose up
 ```
